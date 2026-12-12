@@ -11,7 +11,7 @@
   <p align="center">
     Control engineering by training, side-project tinkerer by habit.
     <br>
-    Most of my repos start with "surely someone has written a script for this" — and end with me writing it.
+    Most of my repos start with “surely someone’s already built this” — and end with me building it myself.
   </p>
 </div>
 
