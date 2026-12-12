@@ -21,7 +21,7 @@
 
 - 🔧 I build small tools for small annoyances in my own life, then open-source them in case they annoy you too.
 - 🤖 I code with AI a lot. It writes, I review, and we both pretend it was my idea.
-- 🌱 Slowly getting better at Python / Go / C / C++ / Linux, plus whatever control engineering throws at me.
+- 🌱 Slowly getting better at Python / C / C++ / Kotlin / Java / Linux, plus whatever control engineering throws at me.
 - 💬 Happy to chat about gadgets, photography, automation, or why my sync job broke at 3 a.m.
 
 ---
