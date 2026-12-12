@@ -44,19 +44,13 @@
   <img src="https://img.shields.io/badge/-Claude-ffb300?style=flat-square&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/-Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
   <img src="https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat-square"/>
-  <img src="https://img.shields.io/badge/-Kimi-ff69b4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/-GLM-00BFFF?style=flat-square"/>
+  <br>
+  <img src="https://img.shields.io/badge/-Codex-000000?style=flat-square&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/-Claude%20Code-fcd34d?style=flat-square&logo=anthropic&logoColor=white"/>
   <img src="https://img.shields.io/badge/-Antigravity-4285F4?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/-DSH-4D6BFE?style=flat-square"/>
   <img src="https://img.shields.io/badge/-Cursor-4C8EDA?style=flat-square"/>
   <img src="https://img.shields.io/badge/-Copilot-4C8EDA?style=flat-square&logo=githubcopilot&logoColor=white"/>
-</p>
-
-<p align="center"><em>And the ones I can mostly handle on my own (on a good day):</em></p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,c,cpp,go,react,mysql,redis,git,linux,docker,idea,vscode,figma&perline=9" />
-  </a>
 </p>
 
 ---
