@@ -31,7 +31,7 @@
 | Project | What it does | Stack | Stars |
 |---|---|---|---|
 | [eudic2maimemo](https://github.com/Frank-Loong/eudic2maimemo) | Syncs Eudic word lists to Maimemo incrementally. Writing a sync script beat re-typing vocab by hand. | Python · GitHub Actions | ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Loong/eudic2maimemo?style=social) |
-| [Notion-to-WordPress](https://github.com/Frank-Loong/Foldship) | Write in Notion, publish to WordPress. One click instead of forty. | PHP · JS · Notion API | ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Loong/Notion-to-WordPress?style=social) |
+| [Foldship](https://github.com/Frank-Loong/Foldship) | Write in Notion, publish to WordPress. One click instead of forty. | PHP · JS · Notion API | ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Loong/Notion-to-WordPress?style=social) |
 | [Footprint-Map](https://github.com/Frank-Loong/Footprint-Map) | A WordPress plugin that pins the cities you've visited on a map. Mild humble-bragging included. | PHP · JS · WordPress | ![GitHub Repo stars](https://img.shields.io/github/stars/Frank-Loong/Footprint-Map?style=social) |
 
 ---
